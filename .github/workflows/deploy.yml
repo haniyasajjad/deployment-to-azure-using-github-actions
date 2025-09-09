@@ -23,6 +23,9 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
 
+    - name: Run flake8 linting
+      run: flake8 app.py
+
     - name: Run tests
       run: echo "No tests configured, skipping pytest"
 
