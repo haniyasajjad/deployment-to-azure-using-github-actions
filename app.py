@@ -5,7 +5,7 @@ app.secret_key = "your_secret_key"  # Required for sessions & flash messages
 
 # Hardcoded credentials for demo
 USERNAME = "admin"
-PASSWORD = "password123"
+PASSWORD => "password123"
 
 @app.route("/")
 def home():
